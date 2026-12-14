@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="el">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Φόρμα παροχής ρεύματος</title><link rel="stylesheet" href="/static/style.css"><script src="/static/app.js" defer></script></head>
+<body>
+<header><div class="brand">ENERGY <span>·</span> Intake</div><small>Τοπική επίδειξη / MVP</small></header>
+<main>
+<section class="intro"><p class="eyebrow">ΕΙΣΑΓΩΓΗ ΛΟΓΑΡΙΑΣΜΟΥ</p><h1>Στοιχεία παροχής ρεύματος</h1><p>Ανεβάστε έναν λογαριασμό, επιβεβαιώστε τα στοιχεία της ηλεκτροδοτούμενης παροχής και αποθηκεύστε τη φόρμα. Η εφαρμογή δεν συνάπτει πραγματική σύμβαση.</p></section>
+<div class="layout">
+<section class="panel"><h2><span>1</span> Λογαριασμός</h2>
+<label class="upload" for="file"><strong>Επιλέξτε αρχείο</strong><small>PDF, JPG, PNG · έως 15 MiB · 10 σελίδες</small><input type="file" id="file" accept=".pdf,.jpg,.jpeg,.png"></label>
+<p id="filename" class="muted"></p><div class="actions"><button id="extract" disabled>Αυτόματη εξαγωγή</button><button id="reset" class="secondary">Νέα φόρμα</button></div>
+<p id="status" role="status" aria-live="polite" class="muted">Επιλέξτε ένα αρχείο ή συμπληρώστε χειροκίνητα.</p>
+<div id="preview" class="preview" hidden></div>
+<div id="metrics" class="metrics" hidden></div></section>
+<section class="panel"><h2><span>2</span> Έλεγχος και υποβολή</h2>
+<div id="notes" class="warning" hidden></div>
+<form id="form">
+<label for="full_name">Ονοματεπώνυμο δικαιούχου</label><input id="full_name" name="full_name" required maxlength="200" autocomplete="off"><small class="field-note" id="e-full_name"></small>
+<label for="address">Διεύθυνση παροχής (οδός και αριθμός)</label><input id="address" name="address" required maxlength="250" autocomplete="off"><small class="field-note" id="e-address"></small>
+<div class="split"><div><label for="postal_code">ΤΚ</label><input id="postal_code" name="postal_code" required inputmode="numeric" maxlength="6" autocomplete="off"><small class="field-note" id="e-postal_code"></small></div><div><label for="city">Πόλη / Περιοχή παροχής</label><input id="city" name="city" required maxlength="120" autocomplete="off"><small class="field-note" id="e-city"></small></div></div>
+<label for="supply_number">Αριθμός παροχής</label><input id="supply_number" name="supply_number" required maxlength="30" autocomplete="off"><small class="field-note" id="e-supply_number"></small>
+<p class="hint">Κρατήστε όλα τα ψηφία της ένδειξης «Αριθμός Παροχής». Ελέγξτε ότι δεν είναι αριθμός μετρητή ή πληρωμής.</p>
+<label class="check"><input type="checkbox" id="reviewed" required>Έλεγξα και επιβεβαιώνω τα πέντε πεδία από το έγγραφο.</label>
+<button id="submit" type="submit">Υποβολή φόρμας</button><p id="receipt" role="status" aria-live="polite"></p>
+</form></section></div>
+<footer>Τα αρχεία δεν αποθηκεύονται μόνιμα από την τοπική εφαρμογή. Η εξαγωγή απαιτεί εξωτερική κλήση API.</footer>
+</main></body></html>

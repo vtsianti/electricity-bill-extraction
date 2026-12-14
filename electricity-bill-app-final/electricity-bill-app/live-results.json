@@ -1,0 +1,245 @@
+{
+  "runs": [
+    {
+      "file": "logariasmos_1.pdf",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "repeat": 1,
+      "status": "ok",
+      "metrics": {
+        "model_requested": "gpt-5.4-mini-2026-03-17",
+        "model_returned": "gpt-5.4-mini-2026-03-17",
+        "api_latency_seconds": 3.962,
+        "input_tokens": 2717,
+        "output_tokens": 262,
+        "cached_input_tokens": 0,
+        "cost": {
+          "usd": 0.00321675,
+          "eur": 0.002972966728280961,
+          "usd_per_eur": 1.082,
+          "input_usd_per_million": 0.75,
+          "cached_usd_per_million": 0.075,
+          "output_usd_per_million": 4.5,
+          "formula": "((2717-0)*0.75+0*0.075+262*4.50)/1000000/1.0820",
+          "price_basis": "Standard non-regional, short context; excludes VAT, exchange fees and cache writes"
+        },
+        "request_id": "req_2348c8ab885f440b99c1acc3d81426cb",
+        "response_id": "resp_0c05d6abf3f6126d016b1e6f399cdc87d28f3eb81a3dab2f7c"
+      },
+      "exact_match": {
+        "full_name": true,
+        "address": true,
+        "postal_code": true,
+        "city": true,
+        "supply_number": false
+      },
+      "reference_file_hash_match": true,
+      "sha256": "67b4637a822793e664ba9924d29fc5b6f6ab6a263dbb866ee6fb8758f79c1272",
+      "pages": 2,
+      "fields": {
+        "full_name": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ",
+        "address": "ΛΕΥΚΑΔΟΣ 27",
+        "postal_code": "11362",
+        "city": "ΑΘΗΝΑ",
+        "supply_number": "10052741936"
+      },
+      "evidence": {
+        "full_name": {
+          "page": 1,
+          "text": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ",
+          "raw_value": "ΠΑΠΑΔΑΚΗΣ ΝΙΚΟΛΑΟΣ"
+        },
+        "address": {
+          "page": 1,
+          "text": "Διεύθυνση ακινήτου: ΛΕΥΚΑΔΟΣ 27",
+          "raw_value": "ΛΕΥΚΑΔΟΣ 27"
+        },
+        "postal_code": {
+          "page": 1,
+          "text": "Διεύθυνση ακινήτου: ΛΕΥΚΑΔΟΣ 27 113 62 ΑΘΗΝΑ",
+          "raw_value": "113 62"
+        },
+        "city": {
+          "page": 1,
+          "text": "Διεύθυνση ακινήτου: ΛΕΥΚΑΔΟΣ 27 113 62 ΑΘΗΝΑ",
+          "raw_value": "ΑΘΗΝΑ"
+        },
+        "supply_number": {
+          "page": 1,
+          "text": "Αριθμός παροχής 1 00527419-3 6",
+          "raw_value": "1 00527419-3 6"
+        }
+      },
+      "notes": [
+        "Ο αριθμός παροχής διαβάζεται από τη σελίδα 1 δίπλα στην ένδειξη «Αριθμός παροχής»."
+      ],
+      "requires_review": true,
+      "end_to_end_seconds": 3.974
+    },
+    {
+      "file": "logariasmos_2.pdf",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "repeat": 1,
+      "status": "ok",
+      "metrics": {
+        "model_requested": "gpt-5.4-mini-2026-03-17",
+        "model_returned": "gpt-5.4-mini-2026-03-17",
+        "api_latency_seconds": 5.68,
+        "input_tokens": 2717,
+        "output_tokens": 193,
+        "cached_input_tokens": 2688,
+        "cost": {
+          "usd": 0.00109185,
+          "eur": 0.0010091035120147875,
+          "usd_per_eur": 1.082,
+          "input_usd_per_million": 0.75,
+          "cached_usd_per_million": 0.075,
+          "output_usd_per_million": 4.5,
+          "formula": "((2717-2688)*0.75+2688*0.075+193*4.50)/1000000/1.0820",
+          "price_basis": "Standard non-regional, short context; excludes VAT, exchange fees and cache writes"
+        },
+        "request_id": "req_466becc886c34651a25a1c9e37fc17b5",
+        "response_id": "resp_062b5af85460eb96016b1e6f3e416c87d2ac7d5b11c711e8a9"
+      },
+      "exact_match": {
+        "full_name": true,
+        "address": false,
+        "postal_code": true,
+        "city": true,
+        "supply_number": false
+      },
+      "reference_file_hash_match": true,
+      "sha256": "ae3074352372e07b2acb0df115d8a3dd9c28cbf327b4af9c3deadce8363bba4a",
+      "pages": 2,
+      "fields": {
+        "full_name": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+        "address": "ΣΜΥΡΝΗΣ 14",
+        "postal_code": "13561",
+        "city": "ΑΓ.ΑΝΑΡΓΥΡΟΙ",
+        "supply_number": ""
+      },
+      "evidence": {
+        "full_name": {
+          "page": 1,
+          "text": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ",
+          "raw_value": "ΚΑΡΑΓΙΑΝΝΗ ΜΑΡΙΑ"
+        },
+        "address": {
+          "page": 1,
+          "text": "ΣΜΥΡΝΗΣ 14",
+          "raw_value": "ΣΜΥΡΝΗΣ 14"
+        },
+        "postal_code": {
+          "page": 1,
+          "text": "13561 ΑΓ.ΑΝΑΡΓΥΡΟΙ",
+          "raw_value": "13561"
+        },
+        "city": {
+          "page": 1,
+          "text": "13561 ΑΓ.ΑΝΑΡΓΥΡΟΙ",
+          "raw_value": "ΑΓ.ΑΝΑΡΓΥΡΟΙ"
+        },
+        "supply_number": {
+          "page": 1,
+          "text": "Αρ. Παροχής: 1-0721487-09",
+          "raw_value": "1-0721487-09"
+        }
+      },
+      "notes": [
+        "Μη αναμενόμενη μορφή αριθμού παροχής· ελέγξτε τον πρωτότυπο.",
+        "supply_number: δεν συμπληρώθηκε με ασφάλεια."
+      ],
+      "requires_review": true,
+      "end_to_end_seconds": 5.701
+    },
+    {
+      "file": "logariasmos_3.pdf",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "repeat": 1,
+      "status": "ok",
+      "metrics": {
+        "model_requested": "gpt-5.4-mini-2026-03-17",
+        "model_returned": "gpt-5.4-mini-2026-03-17",
+        "api_latency_seconds": 5.564,
+        "input_tokens": 3650,
+        "output_tokens": 287,
+        "cached_input_tokens": 0,
+        "cost": {
+          "usd": 0.004029,
+          "eur": 0.00372365988909427,
+          "usd_per_eur": 1.082,
+          "input_usd_per_million": 0.75,
+          "cached_usd_per_million": 0.075,
+          "output_usd_per_million": 4.5,
+          "formula": "((3650-0)*0.75+0*0.075+287*4.50)/1000000/1.0820",
+          "price_basis": "Standard non-regional, short context; excludes VAT, exchange fees and cache writes"
+        },
+        "request_id": "req_b2c38b15d9e542f3afbf3fd74f64e2fc",
+        "response_id": "resp_010c35fb4aa5e04e016b1e6f43b79887d2a6cb55dd1730a1c0"
+      },
+      "exact_match": {
+        "full_name": true,
+        "address": true,
+        "postal_code": true,
+        "city": true,
+        "supply_number": true
+      },
+      "reference_file_hash_match": true,
+      "sha256": "512a7ec3ae4ba6de3fd5053d1eedab68509b7ec7027d91ca7293b1c3660419fe",
+      "pages": 3,
+      "fields": {
+        "full_name": "ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ",
+        "address": "ΜΑΚΕΔΟΝΙΑΣ 41",
+        "postal_code": "55134",
+        "city": "ΘΕΣΣΑΛΟΝΙΚΗΣ",
+        "supply_number": "221849307025"
+      },
+      "evidence": {
+        "full_name": {
+          "page": 1,
+          "text": "ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ",
+          "raw_value": "ΓΕΩΡΓΙΑΔΗΣ ΑΝΔΡΕΑΣ-ΚΩΝΣΤΑΝΤΙΝΟΣ"
+        },
+        "address": {
+          "page": 1,
+          "text": "Διεύθυνση Παροχής: ΜΑΚΕΔΟΝΙΑΣ 41 55134 ΘΕΣΣΑΛΟΝΙΚΗΣ",
+          "raw_value": "ΜΑΚΕΔΟΝΙΑΣ 41"
+        },
+        "postal_code": {
+          "page": 1,
+          "text": "Διεύθυνση Παροχής: ΜΑΚΕΔΟΝΙΑΣ 41 55134 ΘΕΣΣΑΛΟΝΙΚΗΣ",
+          "raw_value": "55134"
+        },
+        "city": {
+          "page": 1,
+          "text": "Διεύθυνση Παροχής: ΜΑΚΕΔΟΝΙΑΣ 41 55134 ΘΕΣΣΑΛΟΝΙΚΗΣ",
+          "raw_value": "ΘΕΣΣΑΛΟΝΙΚΗΣ"
+        },
+        "supply_number": {
+          "page": 1,
+          "text": "Αριθμός Παροχής: 221849307-02 5",
+          "raw_value": "221849307-02 5"
+        }
+      },
+      "notes": [
+        "Διατηρήθηκε ο πλήρης εκτυπωμένος αριθμός· ελέγξτε τη μορφή που απαιτεί το CRM."
+      ],
+      "requires_review": true,
+      "end_to_end_seconds": 5.59
+    }
+  ],
+  "summary": {
+    "gpt-5.4-mini-2026-03-17": {
+      "attempts": 3,
+      "successful_extractions": 3,
+      "scored_runs": 3,
+      "field_exact_match_rate": 0.8,
+      "document_exact_match_rate": 0.3333333333333333,
+      "api_latency_p50_seconds": 5.564,
+      "api_latency_p95_seconds": 5.68,
+      "cost_known_attempts": 3,
+      "cost_known_total_eur": 0.007705730129390019,
+      "mean_known_attempt_eur": 0.0025685767097966728
+    }
+  },
+  "note": "Costs are calculated from returned usage and public rates. Unknown charges are not zero. Accuracy includes failed runs as incorrect when a matching reference exists."
+}
